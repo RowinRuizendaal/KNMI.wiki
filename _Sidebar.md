@@ -1,0 +1,5 @@
+## Week1
+
+- [week 1](https://github.com/RowinRuizendaal/KNMI/wiki/week1)
+- [week 2](https://github.com/RowinRuizendaal/KNMI/wiki/week2)
+- [week 3](https://github.com/RowinRuizendaal/KNMI/wiki/week3)
