@@ -30,8 +30,25 @@ We vroegen ons af of we op de goede weg waren dus hebben we een meeting gehad me
 
 ### 16 december
 
+Nadat we gisteren zijn we gaan brainstormen welke landen we precies wilden bekijken, uiteindelijk hebben we de landen gevonden en daarbij de maatregelen hebben weten te vinden. 
+
+
+
+
 
 ### 17 december
 
+Vervolgens heb ik gekeken naar corona maatregelen in de verschillende landen. Nadat we dat bekeken hebben, kwamen we erachter dat we de datums moesten aanpassen waar we de NO2 uitstoot mee vergeleken omdat de lockdowns eerder aangekondigd en eerder versoepelt waren dus heb ik opnieuw moeten kijken met de datum 12 maart tot 1 mei.
+
 
 ### 18 december
+
+Vandaag hadden we een feedback gesprek met Laurens en Frank over onze schetsen en concept. We kregen het feedback:
+Neem als uitgangspunt een maatregel en ga daarvan uit kijken naar verschillende landen i.p.v. een land en daar kijken op de maatregel omdat de gebruik op die manier zelf moet gaan focussen op een maatregelen en dan telkens verschillende landen moet bekijken, helemaal niet gebruikersvriendelijk.
+
+Daarna hebben we als groep nog een meeting gehouden hoe we het nu wilden gaan doen. Toen zijn we gezamenlijk in Figma aan de slag gegaan en zijn we op het onderstaande terecht gekomen, omdat het ook tijd voor vakantie zijn we na dit gemaakt te hebben vakantie gaan vieren. 
+
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/KNMI/img/schets-3.png)
+
+
