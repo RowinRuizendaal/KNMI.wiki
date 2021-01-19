@@ -1,7 +1,11 @@
 ### 18 januari
 
-vandaag
+Vandaag heb ik de europe images veranderd qua datum en weken, ook heb ik het geprobeerd zo sterk mogelijk te compressen zodat de pagina wat sneller begint te laden, en dat je minder lang hoeft te wachten.
 
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/KNMI/img/europa-2.png)
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/KNMI/img/europa.PNG)
 
 
 ### 19 januari
