@@ -34,8 +34,6 @@ Nadat we gisteren zijn we gaan brainstormen welke landen we precies wilden bekij
 
 
 
-
-
 ### 17 december
 
 Vervolgens heb ik gekeken naar corona maatregelen in de verschillende landen. Nadat we dat bekeken hebben, kwamen we erachter dat we de datums moesten aanpassen waar we de NO2 uitstoot mee vergeleken omdat de lockdowns eerder aangekondigd en eerder versoepelt waren dus heb ik opnieuw moeten kijken met de datum 12 maart tot 1 mei.

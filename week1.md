@@ -43,7 +43,19 @@ Hoeveel effect hebben de corona maatregelen gehad op de NO2 uitstoot in Nederlan
 
 ### 9 december
 
+Vandaag heb ik alles in een processboek lopen zetten, omdat dit allemaal tot nu toe losse bestanden waren, heb ik er voor gekozen om maar meteen alles in het zelfde document te zetten zodat het overzichtelijker is, ook ben ik gaan kijken naar de Google Earth engine manier om te kijken hoe ik de data er uit zou kunnen krijgen voor ons project.
+
+
+
+
 ### 11 december
+
+Vandaag heb ik weer lopen kijken naar de Google Earth engine, ik heb een manier gevonden om de table te exporten naar mijn persoonlijke google drive, echter miste ik een x aantal gegevens, zo heb ik niet de density data want die ontbrak, vervolgens heb ik gekeken waar dat aan zou kunnen liggen.
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/KNMI/img/export-drive.png)
+
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/KNMI/img/export-tabel.png)
 
 ### 12 december
 

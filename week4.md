@@ -1,5 +1,10 @@
 ### 11 januari
 
+Vandaag heb ik alvast een opzetje gemaakt met mijn svelte framework een begin gemaakt, terwijl mijn designers het volgende aan mij opleverde:
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/KNMI/img/design.png)
+
+
 ### 12 januari
 
 We hebben onze tweede versie laten zien aan Bas en Laurens en we hebben het volgende feedback gekregen:
@@ -16,7 +21,11 @@ We hebben na dit feedback moment een meeting gehad met ons drieën en we hebben 
 
 ### 13 januari
 
+Vandaag ben ik op basis van het design componenten begonnen te maken, en alvast een begin weten te maken met svelte.
+
 ### 14 januari
+
+Vandaag liet ik het gene zien aan mijn designers wat ik had gemaakt had, hun hadden nog wat ideeën qua aanpassingen. 
 
 
 ### 15 januari
